@@ -18,7 +18,7 @@ footer,
 .timeline h3,
 footer,
 .signature {
-  color: #343B60 !important;
+  color:#d5eaf2 !important;
 }
 .lore-cards {
   display: grid !important;
@@ -53,12 +53,7 @@ footer,
   .lore-cards {
     grid-template-columns: 1fr !important;
   }
-}
-/* Helle blaue Überschriften */
-.lore-new h2,
-.lore-new h3 {
-  color: #c7e2ed !important;
-}
+
 .lore-new > h2 {
   display: table !important;
   margin: 0 auto 25px !important;
