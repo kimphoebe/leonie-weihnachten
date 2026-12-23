@@ -54,3 +54,16 @@ footer,
     grid-template-columns: 1fr !important;
   }
 }
+/* Helle blaue Überschriften */
+.lore-new h2,
+.lore-new h3 {
+  color: #A8D8F0 !important;
+}
+.lore-new > h2 {
+  display: table !important;
+  margin: 0 auto 25px !important;
+  padding: 15px 25px !important;
+  border: 2px solid #292521 !important;
+  box-shadow: 4px 4px 0 #292521 !important;
+  background: #C9ECDC !important;
+}
