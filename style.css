@@ -1,1 +1,26 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fffaf0;color:#292521;font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}header{height:68px;display:flex;justify-content:space-between;align-items:center;padding:0 7vw;position:sticky;top:0;z-index:5;background:#fffaf0ed;backdrop-filter:blur(10px);border-bottom:2px solid #28231d}.logo{font-family:"Permanent Marker",cursive;color:#ef624d;letter-spacing:.06em}nav{display:flex;gap:22px;font-size:.82rem;font-weight:700}.hero{min-height:83vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:70px 20px;position:relative;overflow:hidden;background:linear-gradient(135deg,#ffe27c,#ffb6a5 50%,#b7e5d2)}.eyebrow{font-size:.68rem;letter-spacing:.18em;font-weight:800}.hero h1{font:clamp(4.2rem,13vw,10rem) "Permanent Marker",cursive;color:#ef5948;text-shadow:5px 5px 0 #fff8df,9px 9px 0 #292521;transform:rotate(-3deg);margin:25px 0}.hero-sub{font:italic 1.2rem "Playfair Display",serif}.button{display:inline-block;border:2px solid #292521;background:#fffaf0;padding:14px 22px;font-weight:800;box-shadow:5px 5px 0 #292521;transition:.2s;cursor:pointer}.button:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 #292521}.sticker{position:absolute;padding:12px;border:2px solid #292521;border-radius:50%;font:1rem "Permanent Marker",cursive;transform:rotate(12deg)}.s1{left:14%;top:22%;background:#fff}.s2{right:13%;bottom:20%;background:#b9e8d5}.confetti{position:absolute;bottom:8%;font-size:2rem;letter-spacing:1.3rem;color:#ef5948;animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-10px) rotate(4deg)}}.section{max-width:950px;margin:auto;padding:90px 24px}.section h2{font:clamp(2.2rem,5vw,3.6rem) "Permanent Marker",cursive;text-align:center;margin:12px 0 25px;color:#ef624d}.section>.eyebrow{text-align:center}.center{text-align:center;max-width:650px;line-height:1.8;margin:0 auto 30px}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}.timeline article{padding:22px;background:#ffe8a5;border:2px solid #292521;box-shadow:5px 5px 0 #292521;transform:rotate(-1deg)}.timeline article:nth-child(2){background:#c9ecdc;transform:rotate(1deg)}.timeline article:nth-child(3){background:#ffd0c5}.timeline b{font-size:.65rem;letter-spacing:.12em}.timeline h3{font:1.4rem "Permanent Marker",cursive;color:#e85d49}.timeline p{font-size:.85rem;line-height:1.6}.museum{max-width:none;background:#fff0d0;padding-left:max(24px,calc((100vw - 902px)/2));padding-right:max(24px,calc((100vw - 902px)/2));border-top:2px dashed #292521;border-bottom:2px dashed #292521}.exhibits{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.exhibits button{border:2px solid #292521;background:#fff;padding:20px 8px;font-size:2rem;cursor:pointer;box-shadow:4px 4px 0 #292521;transition:.2s}.exhibits button:hover{transform:translateY(-5px) rotate(2deg)}.exhibits button span{display:block;font: .7rem "Permanent Marker",cursive;margin-top:10px}.joke-result{min-height:65px;margin:25px auto 15px;max-width:650px;text-align:center;padding:18px;background:#fff;border:2px dashed #ef8b67;line-height:1.6}.random{display:block;margin:0 auto}.talents{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.talents span{padding:14px 18px;background:#d7f0e2;border:2px solid #292521;border-radius:30px;font-weight:700}.photos{display:grid;grid-template-columns:1fr 1fr;gap:22px}.photos figure{margin:0;padding:12px 12px 18px;background:#fff;border:2px solid #292521;box-shadow:5px 5px 0 #292521;transform:rotate(-2deg)}.photos figure:nth-child(2){transform:rotate(2deg)}.photos img,.photos figure span{width:100%;height:240px;object-fit:cover}.photos figure span{display:none;place-content:center;background:#ffedbd;color:#e65f4b}.photos figcaption{text-align:center;padding-top:12px;font:italic 1rem "Playfair Display",serif}.playlist{background:#d9f0e4;border:2px solid #292521;box-shadow:7px 7px 0 #292521;text-align:center}.playlist>a{display:inline-block;margin-top:12px;padding:14px 18px;background:#fff;border:2px solid #292521;font-weight:800}.love-note{max-width:700px;margin:auto;padding:35px;background:#fff0d0;border:2px solid #292521;box-shadow:7px 7px 0 #ef8b67;font:1rem/1.9 "Playfair Display",serif}.signature{text-align:right;color:#e65f4b;font-style:italic}footer{text-align:center;padding:35px;font:1rem "Permanent Marker",cursive;color:#ef624d}@media(max-width:650px){header{padding:0 15px}nav{gap:10px;font-size:.7rem}.section{padding:65px 20px}.timeline{grid-template-columns:1fr}.exhibits{grid-template-columns:1fr 1fr}.photos{grid-template-columns:1fr}.sticker{font-size:.75rem}.s1{left:5%}.s2{right:5%}}
+/* Neue elegante Schriftarten und Farben */
+
+.logo,
+.hero h1,
+.section h2,
+.timeline h3,
+.exhibits button span,
+footer {
+  font-family: "Playfair Display", serif;
+  color: #465348;
+  letter-spacing: normal;
+}
+
+/* Große Überschrift */
+.hero h1 {
+  text-shadow: none;
+  transform: none;
+}
+
+/* Alle übrigen roten Schriftfarben entfernen */
+.photos figure span,
+.signature,
+.confetti {
+  color: #465348;
+}
