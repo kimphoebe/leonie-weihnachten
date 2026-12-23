@@ -20,3 +20,37 @@ footer,
 .signature {
   color: #343B60 !important;
 }
+.lore-cards {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  margin-top: 35px;
+  width: 100%;
+}
+
+.lore-cards article {
+  display: block !important;
+  padding: 25px !important;
+  border: 2px solid #292521 !important;
+  box-shadow: 4px 4px 0 #292521 !important;
+  border-radius: 0 !important;
+  min-width: 0;
+}
+
+.lore-cards article:nth-child(1) {
+  background: #FFE8A5 !important;
+}
+
+.lore-cards article:nth-child(2) {
+  background: #C9ECDC !important;
+}
+
+.lore-cards article:nth-child(3) {
+  background: #FFD0C5 !important;
+}
+
+@media(max-width:650px) {
+  .lore-cards {
+    grid-template-columns: 1fr !important;
+  }
+}
