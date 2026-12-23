@@ -12,3 +12,11 @@ footer,
   font-weight: 700;
   letter-spacing: -0.03em;
 }
+.logo,
+.hero h1,
+.section h2,
+.timeline h3,
+footer,
+.signature {
+  color: #343B60 !important;
+}
